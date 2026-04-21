@@ -1,0 +1,6 @@
+@PaathGridSelfBackend_HostAddress = http://localhost:5183
+
+GET {{PaathGridSelfBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
